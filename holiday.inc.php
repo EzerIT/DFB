@@ -326,7 +326,7 @@ class Holiday {
             case 64:
                 return "Juledag";
             case 65:
-                return "Juledag - aftensang";
+                return "Juledag &ndash; aftensang";
             case 66:
                 return "Anden juledag / Sankt Stefans dag";
             case 67:
