@@ -467,13 +467,18 @@ $lessons1 = [
             ref_refg("hebr",1,1,5),
             ref_refg("luk",2,1,14) ],
 
+    // Juledag - aftensang
+    65 => [ ref_refh("mika",5,1,4,"Mika 5,1-4a"),
+            ref_refg("tit",2,11,14),
+            ref_refg("luk",2,15,20) ."<br>eller ". ref_refg("joh",1,14,18) ],
+
     // Anden juledag / Sankt Stefans dag
-    65 => [ ref_refh("jer",1,17,19),
+    66 => [ ref_refh("jer",1,17,19),
             ref_refg("apg",6,8,14) ."<br>og ". ref_refg("apg",7,54,60),
             ref_refg("matt",23,34,39) ],
 
     // Julesøndag
-    66 => [ ref_refh("es",63,7,9),
+    67 => [ ref_refh("es",63,7,9),
             ref_refg("gal",4,4,7),
             ref_refg("luk",2,25,40) ],
 
@@ -811,13 +816,18 @@ $lessons2 = [
             ref_refg("1joh",4,7,11), 
             ref_refg("joh",1,1,14) ],
 
+    // Juledag - aftensang
+    65 => [ ref_refh("mika",5,1,4,"Mika 5,1-4a"),
+            ref_refg("tit",2,11,14),
+            ref_refg("luk",2,15,20) ."<br>eller ". ref_refg("joh",1,14,18) ],
+
     // Anden juledag / Sankt Stefans dag
-    65 => [ ref_refh("es",50,4,7),
+    66 => [ ref_refh("es",50,4,7),
             ref_refg("apg",6,8,14) ."<br>og ". ref_refg("apg",7,54,60),
             ref_refg("matt",10,32,42) ],
 
     // Julesøndag
-    66 => [ ref_refh("sl",27,1,5) ."<br>eller ". ref_refh("jer",31,15,17),
+    67 => [ ref_refh("sl",27,1,5) ."<br>eller ". ref_refh("jer",31,15,17),
             ref_refg("rom",3,19,22,"Rom 3,19-22a"),
             ref_refg("matt",2,13,23) ],
 
@@ -915,7 +925,7 @@ $dow = idate('w');
                           <?php
                           $holidays = new Holiday($start_year1);
 
-                          for ($hn=59; $hn<=66; ++$hn ) {
+                          for ($hn=59; $hn<=67; ++$hn ) {
                               echo "<tr>\n";
                               echo make_holiday($holidays,$hn),"\n";
 
@@ -978,7 +988,7 @@ $dow = idate('w');
                           <?php
                           $holidays = new Holiday($start_year2);
 
-                          for ($hn=59; $hn<=66; ++$hn ) {
+                          for ($hn=59; $hn<=67; ++$hn ) {
                               echo "<tr>\n";
                               echo make_holiday($holidays,$hn),"\n";
 

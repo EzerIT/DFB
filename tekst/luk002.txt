@@ -1,10 +1,12 @@
 !!<Modenhed: Ufuldstændigt>!!
-!!<Oversættelse: Trine Tøndering>!!
-!!<Eksegetisk bearbejdning: Jørgen Bækgaard Thomsen>!!
+!!<Oversættelse: Trine Tøndering og Christian Maymann>!!
+!!<Eksegetisk bearbejdning: Jørgen Bækgaard Thomsen og Trine Tøndering>!!
 !!<Litterært tjek: Endnu ikke sket>!!
-!!<Dato for denne version: 11.01.2022>!!
+!!<Dato for denne version: 13.12.2026>!!
 
 ===Lukasevangeliet, kapitel 2===
+
+==Jesu fødsel==
 
 v1 Men det skete i de dage at der udgik en befaling fra kejser Augustus om at holde folketælling i hele verden.
 v2 (Denne første folketælling skete mens Kvirinius var statholder i Syrien.)
@@ -21,9 +23,20 @@ v12 Og dette skal I have som tegn: I skal finde et barn der er svøbt og ligger 
 v13 Og pludselig var der med engelen en himmelsk hærskare som priste Gud og sagde:
 v14 >>Ære være Gud i det højeste, og fred på jorden i mennesker med velbehag!<<
 
+v15 Da englene var taget fra dem op til himlen, sagde hyrderne til hinanden: »Lad os gå ind til Betlehem og se det der er sket, som Herren har kundgjort os.«
+v16 De skyndte sig derhen og fandt både Maria og Josef og barnet som lå i krybben.
+v17 Da de havde set det, fortalte de om det der var blevet sagt til dem om dette barn.
+v18 Og alle som hørte det, undrede sig over det som hyrderne fortalte dem.
+v19 Men Maria gemte alle disse ord og tænkte over dem i sit hjerte.
+v20 Og hyrderne vendte tilbage og ærede og priste Gud for alt hvad de havde hørt og set, sådan som det var blevet sagt til dem.
 
 v21 Og da otte dage var gået så han skulle omskæres, fik han navnet Jesus, som han var blevet kaldt af engelen før han blev undfanget i sin mors liv.
 
+==Simeon og Anna==
+
+v22 ...
+v23 ...
+v24 ...
 
 v25 Og se, der var en mand i Jerusalem ved navn Simeon, og denne mand var retfærdig og gudfrygtig og forventede Israels trøst, og Helligånden var over ham.
 v26 Det var blevet åbenbaret ham af Helligånden at han ikke skulle se døden, førend han havde set Herrens salvede.
@@ -42,6 +55,8 @@ v38 I samme stund trådte hun frem og priste Gud og talte om ham til alle som fo
 
 v39 Da de havde fuldført det hele efter Herrens lov, vendte de tilbage til Galilæa til deres egen by Nazaret.
 v40 Men det lille barn voksede og blev stærkt, fuld af visdom; og Guds nåde var over det.
+
+==Den tolvårige Jesus i templet==
 
 v41 Hvert år rejste hans forældre til Jerusalem til påskefesten.
 v42 Også da han var blevet tolv år gammel, drog de derop som det var sædvane ved festen,

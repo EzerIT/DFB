@@ -236,10 +236,11 @@ class Holiday {
             case 63:
                 return $this->get_christmas_eve();
             case 64:
-                return $this->get_christmas_day();
             case 65:
-                return $this->get_st_stephens_day();
+                return $this->get_christmas_day();
             case 66:
+                return $this->get_st_stephens_day();
+            case 67:
                 return $this->get_christmas_sunday();
             default:
                 return null;
@@ -325,8 +326,10 @@ class Holiday {
             case 64:
                 return "Juledag";
             case 65:
-                return "Anden juledag / Sankt Stefans dag";
+                return "Juledag - aftensang";
             case 66:
+                return "Anden juledag / Sankt Stefans dag";
+            case 67:
                 return "Julesøndag";
 
             case 99:
