@@ -1,7 +1,7 @@
 !!<Oversættelse: Torben Kjær>!!
 !!<Eksegetisk bearbejdning: Endnu ikke sket>!!
 !!<Litterært tjek: Trine Tøndering>!!
-!!<Dato for denne version: 09.11.2026>!!
+!!<Dato for denne version: 18.12.2026>!!
 ===Matthæusevangeliet, kapitel 5===
 
 ==Bjergprædikenen==
@@ -10,23 +10,23 @@ v1 Men da Jesus så skarerne, steg han op på bjerg, og da han satte sig, kom ha
 
 ==Saligprisningerne==
 
-v3 >>Velsignede er de fattige i Ånden, for Himlenes rige er deres.
+v3 >>Salige{N: salig} er de fattige i Ånden, for Himlenes rige er deres.
 
-v4 Velsignede er de som sørger, for de vil blive trøstet.
+v4 Salige er de som sørger, for de vil blive trøstet.
 
-v5 Velsignede er de ydmyge{T: Kan også oversættes >>sagtmodige<< eller >>milde<<.} for de vil arve jorden.
+v5 Salige er de ydmyge{T: Kan også oversættes >>sagtmodige<< eller >>milde<<.} for de vil arve jorden.
 
-v6 Velsignede er de som sulter og tørster efter retfærdighed, for de vil blive mættet.
+v6 Salige er de som sulter og tørster efter retfærdighed, for de vil blive mættet.
 
-v7 Velsignede er de som er barmhjertige, for de vil blive vist barmhjertighed.
+v7 Salige er de som er barmhjertige, for de vil blive vist barmhjertighed.
 
-v8 Velsignede er de rene af hjertet, for de vil se Gud.
+v8 Salige er de rene af hjertet, for de vil se Gud.
 
-v9 Velsignede er de som stifter fred, for de vil blive kaldt Guds børn.
+v9 Salige er de som stifter fred, for de vil blive kaldt Guds børn.
 
-v10 Velsignede er de som forfølges for retfærdigheds skyld, for Himlenes rige er deres.
+v10 Salige er de som forfølges for retfærdigheds skyld, for Himlenes rige er deres.
 
-v11 Velsignede er I når man håner og forfølger jer, og når man lyver jer alt ondt på for min skyld. v12 Glæd jer og fryd jer, for jeres løn vil blive stor i himlene, for på den måde har de forfulgt profeterne før jer.
+v11 Salige er I når man håner og forfølger jer, og når man lyver jer alt ondt på for min skyld. v12 Glæd jer og fryd jer, for jeres løn vil blive stor i himlene, for på den måde har de forfulgt profeterne før jer.
 
 ==Jordens salt og verdens lys==
  

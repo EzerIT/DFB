@@ -1,13 +1,13 @@
 !!<Oversættelse: Jørgen Bækgaard Thomsen>!!
 !!<Eksegetisk bearbejdning: Christian Højgaard>!!
 !!<Eksegetisk layout: Mikkel Kølkær>!!
-!!<Dato for denne version: 08.10.2022>!!
+!!<Dato for denne version: 18.12.2026>!!
 
 ===Salme 1===
 
 ==David beskriver de gudfrygtiges forhold og lyksalighed==
 
-//0 v1 Salig det menneske //3 som ikke vandrer efter ugudeliges råd
+//0 v1 Salig{N: salig} det menneske //3 som ikke vandrer efter ugudeliges råd
 
 //5 og ikke går ind på synderes vej //5 eller sidder i spotteres forsamling,
  

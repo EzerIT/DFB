@@ -38,7 +38,7 @@ mb_internal_encoding('UTF-8');
                   </div>
               <?php endif; ?>
 
-              <a class="btn btn-secondary" href="#" onclick="window.history.go(-1)">Tilbage</a>
+              <a class="btn btn-secondary" href="#" onclick="window.history.back(); return false;">Tilbage</a>
             </div>
           </div>
         </div>
