@@ -231,7 +231,7 @@ if ($with_verses) {
     echo '    \renewcommand{\bibverse}{#1}%',"\n";
     echo '    \edef\posit{\bibbook\ \bibchap,\bibverse}%',"\n";
     echo '    \edef\posithead{\bibbook\ \bibchap}%',"\n";
-    echo '    {\scriptsize\color{red} $^{#1}$}\ignorespaces%',"\n";
+    echo '    {\scriptsize\textcolor{red}{$^{#1}$}}\ignorespaces%',"\n";
     echo '}',"\n";
 }
 else
