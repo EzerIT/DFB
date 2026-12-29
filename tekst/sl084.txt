@@ -1,86 +1,100 @@
 !!<Oversættelse: Jørgen Bækgaard Thomsen>!!
 !!<Litterært tjek: Trine Tøndering>!!
 !!<Eksegetisk bearbejdning: Nicolai Winther-Nielsen>!!
-!!<Dato for denne version: 17.07.2017>!!
+!!<Dato for denne version: 29.12.2026>!!
 
 ===Salme 84===
-
 ==Overskrift==
-v1 Til korlederen.{E: Betydningen af *lamnaṣṣēₐḥ* er usikker, men det er sandsynligvis afledet af et verbum der betyder >>dirigere<<.} Al-ha-gittit.{T: Det vides ikke hvad der er ment med dette udtryk; det kan både være en melodiangivelse og en instrumentbetegnelse.}
+//0 v1 Til korlederen.{H: Sl 4,1} 
+//3 Al-ha-gittit.{H: Sl 8,1}
 
-Af Koras sønner. En salme.
+//2 Af Koras sønner. 
+//1 En salme.
 
-==Længsel efter templet==
-v2 Hvor elskelige er dine boliger,
+ ==Længsel efter templet==
 
-Hærskarers{T: I ældre tid uoversat: >>Zebaoth<<} HERRE!
+//0 v2 Hvor indtagende er dine boliger,
 
-v3 Min sjæl længtes, ja, var ved at gå til af længsel{T: Ordret: >>hentæredes<<.}
+//5 Hærskarers{N: Hærskarers} HERRE!
 
-efter HERRENS forgårde,
+//4 v3 Min sjæl længtes, ja, var ved at gå til af længsel
 
-mit hjerte og mit kød skal jublende prise{T: Oversættes ofte: >>råber efter<<. Det vil dog være eneste gang at dette adskillige gange forekommende verbum optræder i pi’el i den betydning i GT.}
+//6 efter HERRENS forgårde,
+
+//5 mit hjerte og min krop vil juble over  
 
 den levende Gud.
 
-v4 Selv fuglen{T: Undertiden oversat: >>spurven<<} har fundet et bo
+//3 v4 Selv fuglen har fundet et bo{N: Hus}
 
-og svalen en rede til sig,
+//5 og svalen en rede,
 
-hvor den har lagt sine unger:
+//6 hvor den har puttet sine unger,
 
-Dine altre, Hærskarers{T: I ældre tid uoversat: >>Zebaoth<<} HERRE,
+//4 ved dine altre, 
+//5 Hærskarers HERRE, 
 
 min konge og min Gud!
 
-v5 Salige er de som bor i dit hus,
+//2 v5 Salige{N: Salig} er de som bor i dit tempel{N: Hus},
 
-til stadighed skal de prise dig. Sela{N: Sela}
+//4 til stadighed vil de prise dig. 
+//5 Sela{N: Sela}
 
-==Pilgrimmenes lykke==
-v6 Saligt er det menneske, hvis styrke er i dig,
+ ==Pilgrimmenes lykke==
 
-på hvis hjerte det ligger at drage på valfart.{E: Ordret: >>i/på hvis hjerte der er veje<<. Både Septuaginta og sammenhængen støtter at der med >>veje<< er tænkt på valfart. Der er forskellige forslag til rettelser, bl.a. at rette: *mᵊsillôt* (>>veje<<) til: *kislôt*: >>tillid<<.}
+//3 v6 Saligt er det menneske, 
+//5 hvis styrke er i dig,
 
-v7 Når de drager igennem Baka-dalen,
+//6 som har hjerte for pilgrimsrejser.{T: Ordret: >>i/på hvis hjerte der er hovedveje<<. }
 
-gør de den til et kildevæld,
+//5 v7 Når de drager igennem Baka-dalen,
 
-ja, tidligregnen{T: Det er efterårets første, lette regn efter sommerens tørke. Oversættes derfor også: >>efterårsregnen<<} skal hylle den i velsignelser.
+//4 gør de den til et kildevæld,
 
-v8 De skal gå frem fra kraft til kraft,
+//6 ja, efterårsregnen vil hylle den i velsignelser.
 
-de skal se{E: Den masoretiske tekst lyder ordret oversat: >>han skal vise sig for Gud på Zion<<. Subjektet kan evt. opfattes kollektivt (>>de<<) eller upersonligt (>>man<<). Sætningen kan måske (let omskrevet) oversættes: >>indtil enhver viser sig for Gud på Zion<<. Ofte går man dog ud fra (som forudsat her) at verbet ikke skal være *yērāʔeʰ* (>>han skal/vil vise sig<<), men: *yirʔû*: >>de skal se<<, som i forbindelse med præpositionen *ʔel* (>>hen til<<) er udtryk for at man ser hen til én med håb.} hen til Gud på Zion.
+//5 v8 De vil gå frem fra kraft til kraft,
 
-==Bøn for kongen==
-v9 HERRE, Gud Sebaot,{E: Ordet betyder: >>hærskarer<<. Det optræder 285 gange i GT, og de allerfleste gange i konstruktforhold (genitiv) til HERREN (oftest oversat: >>Hærskarers Herre<<). Men det er ikke tilfældet her. Her står det selvstændigt og må opfattes som et af Guds navne.} hør min bøn,
+//6 de vil vise sig{H: 2 Mos 23,17} for Gud på Zion.
 
-lyt, Jakobs Gud. Sela
- 
-v10 Se til vort skjold, Gud,
+ ==Bøn for kongen==
 
-se på din salvedes ansigt.
+//1 v9 HERRE, Gud Zebaot,{E: *ṣᵊvāʔôt* (>>hærskarer<<) står her ikke i konstruktforhold (genitiv) og er derfor et egennavn.} 
+//4 hør min bøn,
 
-==Gud og hans tempel er livets kilde==
-v11 Sandelig, én dag i dine forgårde er bedre
+//4 lyt, 
+//6 Jakobs Gud. 
+//5 Sela
 
-end tusind som jeg har valgt.{E: Ofte foreslås det i stedet for *bāḥartî* (>>som jeg har valgt<<) at rette til: *bᵊḥedrî*: >>i mit kammer<< = hjemme. Men rettelsen forekommer vilkårlig.}
+//3 v10 Vores skjold, 
+//4 se på det, 
+//7 Gud,
 
-At befinde sig ved tærsklen til min Guds hus
+//6 se på din salvedes ansigt!
 
-er bedre end at bo i ugudeliges telte.
+ ==Gud og hans tempel er livets kilde==
 
-v12 For HERREN Gud er sol og skjold,
+//5 v11 For én dag i dine forgårde er bedre 
 
-HERREN giver nåde og ære,
+end tusind 
+//2 som jeg har valgt.
 
-intet godt nægter han dem
+//5 At stå på tærsklen til min Guds tempel{N: Hus}
 
-som vandrer i oprigtighed.
+//4 er bedre end at bo i ugudeliges telte.
 
-v13 Hærskarers{T: I ældre tid uoversat: >>Zebaoth<<} HERRE,
+//3 v12 For HERREN Gud er sol og skjold,
 
-saligt er det menneske som stoler på dig!
+//4 HERREN giver nåde og ære,
 
+//5 intet godt nægter han dem
+
+//6 som lever uangribeligt.
+
+//1 v13 Hærskarers HERRE,
+
+//2 saligt er det menneske 
+//3 som stoler på dig!
 
 
